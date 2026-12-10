@@ -27,6 +27,12 @@ export class SelectInputComponent extends SelectInputBaseWithDataSource<any> {
    */
   @Input() public displayAsInnerHTML: boolean = false;
 
+  /**
+   * Only for multiple selection:
+   * The size (number of visible options) of the select input element.
+   */
+  @Input() public size: number | undefined = undefined;
+
   public constructor() {
     super();
   }

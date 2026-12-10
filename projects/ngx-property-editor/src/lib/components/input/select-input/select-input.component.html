@@ -25,6 +25,7 @@
           [disabled]="disabled || readonly"
           [required]="required"
           [multiple]="multiple"
+          [size]="!multiple ? 1 : (size && size > 0 ? size : 4)"
           [ngModel]="multiple ? value : [value]"
           (ngModelChange)="value = multiple ? $event : $event?.length ? $event[0] : undefined; emitValueChange(value)">
     <option *ngIf="placeholder && !disabled && !readonly" disabled>{{placeholder}}</option>
